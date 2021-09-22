@@ -41,3 +41,11 @@ Instructions to install db-migrate
     Bring the migration up db-migrate up
     Bring the migration down db-migrate down
 
+
+Securing the sensitive data
+
+Store data with pgcrypt in postgreSQL INSERT
+
+Secure data in typescript with hashing and salt.
+As simply hashing can be weak for brute attack, adding Salt, an extra string sequence to the beginning or end of a password before hashing, makes it much harder for attackers to decrypt passwords.
+Bcrypt is a very common library for password hashing in web apps
